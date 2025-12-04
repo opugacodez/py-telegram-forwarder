@@ -1,0 +1,12 @@
+# Arquivo de sessão do Telethon
+*.session
+*.session-journal
+
+# Arquivo com as credenciais e variáveis de ambiente
+.env
+
+# Diretórios de cache e dependências do Python
+__pycache__/
+.venv/
+venv/
+env/
